@@ -1,0 +1,10 @@
+# Upstream data is downloaded on demand and never redistributed
+/data/
+/validation/.cache/
+
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
