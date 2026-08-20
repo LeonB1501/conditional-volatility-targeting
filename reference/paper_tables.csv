@@ -1,0 +1,67 @@
+asset,scheme,statistic,value
+US market,unmanaged,sharpe,0.59
+US market,unmanaged,max_drawdown,52.8
+US market,unmanaged,expected_shortfall_99,-14.9
+US market,conventional,sharpe_change,0.15
+US market,conventional,drawdown_change,-7.0
+US market,conventional,turnover,2.4
+US market,conventional,vol_ratio,1.16
+US market,conditional,sharpe_change,0.16
+US market,conditional,drawdown_change,-8.3
+US market,conditional,turnover,1.6
+US market,conditional,vol_ratio,0.97
+Size,unmanaged,sharpe,0.25
+Size,unmanaged,max_drawdown,46.5
+Size,unmanaged,expected_shortfall_99,-5.9
+Size,conventional,sharpe_change,-0.15
+Size,conventional,drawdown_change,3.8
+Size,conventional,turnover,1.6
+Size,conventional,vol_ratio,0.99
+Size,conditional,sharpe_change,-0.11
+Size,conditional,drawdown_change,-0.6
+Size,conditional,turnover,1.0
+Size,conditional,vol_ratio,0.89
+Value,unmanaged,sharpe,0.13
+Value,unmanaged,max_drawdown,42.9
+Value,unmanaged,expected_shortfall_99,-10.2
+Value,conventional,sharpe_change,-0.13
+Value,conventional,drawdown_change,19.2
+Value,conventional,turnover,1.7
+Value,conventional,vol_ratio,0.95
+Value,conditional,sharpe_change,-0.05
+Value,conditional,drawdown_change,6.5
+Value,conditional,turnover,1.2
+Value,conditional,vol_ratio,0.83
+Profitability,unmanaged,sharpe,0.19
+Profitability,unmanaged,max_drawdown,34.6
+Profitability,unmanaged,expected_shortfall_99,-7.2
+Profitability,conventional,sharpe_change,-0.08
+Profitability,conventional,drawdown_change,1.0
+Profitability,conventional,turnover,1.6
+Profitability,conventional,vol_ratio,0.95
+Profitability,conditional,sharpe_change,-0.09
+Profitability,conditional,drawdown_change,-1.5
+Profitability,conditional,turnover,1.3
+Profitability,conditional,vol_ratio,0.86
+Investment,unmanaged,sharpe,0.26
+Investment,unmanaged,max_drawdown,48.5
+Investment,unmanaged,expected_shortfall_99,-9.2
+Investment,conventional,sharpe_change,-0.22
+Investment,conventional,drawdown_change,17.5
+Investment,conventional,turnover,2.0
+Investment,conventional,vol_ratio,1.00
+Investment,conditional,sharpe_change,-0.18
+Investment,conditional,drawdown_change,7.7
+Investment,conditional,turnover,1.4
+Investment,conditional,vol_ratio,0.87
+Momentum,unmanaged,sharpe,0.14
+Momentum,unmanaged,max_drawdown,51.3
+Momentum,unmanaged,expected_shortfall_99,-18.0
+Momentum,conventional,sharpe_change,0.16
+Momentum,conventional,drawdown_change,-7.4
+Momentum,conventional,turnover,2.0
+Momentum,conventional,vol_ratio,0.93
+Momentum,conditional,sharpe_change,0.17
+Momentum,conditional,drawdown_change,-6.8
+Momentum,conditional,turnover,1.1
+Momentum,conditional,vol_ratio,0.79
