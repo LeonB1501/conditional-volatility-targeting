@@ -1,0 +1,29 @@
+{
+  "F-F_Research_Data_Factors_daily_CSV.zip": {
+    "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+    "crsp_release": "202610"
+  },
+  "Portfolios_Formed_on_ME_Daily_CSV.zip": {
+    "sha256": "cfabd976c95389437765d79d7e799b83138ce30ff20a9456aaac43b90eccfb51",
+    "crsp_release": "202610"
+  },
+  "6_Portfolios_2x3_daily_CSV.zip": {
+    "sha256": "4cd6e9aa63b90556353ef8c4993358d8962e0c64bd478795a0374cec838e533f",
+    "crsp_release": "202610"
+  },
+  "6_Portfolios_ME_OP_2x3_daily_CSV.zip": {
+    "sha256": "c943f74e6d878d0b425b34f7c569aec1ac45a7d41da22f14b805ba7e2842d063",
+    "crsp_release": "202610"
+  },
+  "6_Portfolios_ME_INV_2x3_daily_CSV.zip": {
+    "sha256": "43388dc74d790866714562360629612fc3fd77fddb5cd8734c1ab1bfe8d4aa37",
+    "crsp_release": "202610"
+  },
+  "6_Portfolios_ME_Prior_12_2_Daily_CSV.zip": {
+    "sha256": "fa38cd737ecf547e0864bbae3e963c29cde30d3ae354da736adc57ec4a766ded",
+    "crsp_release": "202610"
+  },
+  "VIX_History.csv": {
+    "sha256": "ef29b9d4ead0c64ba0455f533ae6e57c2a49115a3c2698030f9c385465cee487"
+  }
+}
