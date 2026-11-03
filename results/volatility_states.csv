@@ -1,0 +1,19 @@
+asset,state,months,ann_return,ann_vol,sharpe
+US market,low,86,0.1302,0.0921,1.4133
+US market,medium,240,0.0483,0.1425,0.3393
+US market,high,121,0.1196,0.1943,0.6156
+Size,low,41,0.0209,0.0526,0.3968
+Size,medium,318,0.0128,0.0583,0.2186
+Size,high,190,0.0230,0.0925,0.2491
+Value,low,79,0.0274,0.0670,0.4088
+Value,medium,276,0.0147,0.0890,0.1647
+Value,high,194,0.0210,0.1467,0.1432
+Profitability,low,98,0.0230,0.0520,0.4421
+Profitability,medium,287,0.0150,0.0673,0.2229
+Profitability,high,164,0.0253,0.1311,0.1930
+Investment,low,115,-0.0087,0.0527,-0.1644
+Investment,medium,300,0.0323,0.0701,0.4611
+Investment,high,134,0.0509,0.1446,0.3524
+Momentum,low,64,0.0639,0.0850,0.7518
+Momentum,medium,314,0.0556,0.1283,0.4332
+Momentum,high,171,-0.0286,0.2418,-0.1182

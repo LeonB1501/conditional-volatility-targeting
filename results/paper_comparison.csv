@@ -1,0 +1,67 @@
+asset,scheme,statistic,paper,replicated,difference
+US market,unmanaged,sharpe,0.5900,0.5525,-0.0375
+US market,unmanaged,max_drawdown,52.8000,54.1159,1.3159
+US market,unmanaged,expected_shortfall_99,-14.9000,-15.4621,-0.5621
+US market,conventional,sharpe_change,0.1500,0.1372,-0.0128
+US market,conventional,drawdown_change,-7.0000,-10.7990,-3.7990
+US market,conventional,turnover,2.4000,2.2982,-0.1018
+US market,conventional,vol_ratio,1.1600,1.1284,-0.0316
+US market,conditional,sharpe_change,0.1600,0.1389,-0.0211
+US market,conditional,drawdown_change,-8.3000,-12.5868,-4.2868
+US market,conditional,turnover,1.6000,1.5756,-0.0244
+US market,conditional,vol_ratio,0.9700,0.9735,0.0035
+Size,unmanaged,sharpe,0.2500,0.2364,-0.0136
+Size,unmanaged,max_drawdown,46.5000,51.0533,4.5533
+Size,unmanaged,expected_shortfall_99,-5.9000,-6.3158,-0.4158
+Size,conventional,sharpe_change,-0.1500,-0.1547,-0.0047
+Size,conventional,drawdown_change,3.8000,4.5225,0.7225
+Size,conventional,turnover,1.6000,1.6406,0.0406
+Size,conventional,vol_ratio,0.9900,1.0218,0.0318
+Size,conditional,sharpe_change,-0.1100,-0.1015,0.0085
+Size,conditional,drawdown_change,-0.6000,-2.7202,-2.1202
+Size,conditional,turnover,1.0000,1.0548,0.0548
+Size,conditional,vol_ratio,0.8900,0.8989,0.0089
+Value,unmanaged,sharpe,0.1300,0.1697,0.0397
+Value,unmanaged,max_drawdown,42.9000,46.3577,3.4577
+Value,unmanaged,expected_shortfall_99,-10.2000,-9.9721,0.2279
+Value,conventional,sharpe_change,-0.1300,-0.1087,0.0213
+Value,conventional,drawdown_change,19.2000,13.9272,-5.2728
+Value,conventional,turnover,1.7000,1.8768,0.1768
+Value,conventional,vol_ratio,0.9500,1.0160,0.0660
+Value,conditional,sharpe_change,-0.0500,-0.0531,-0.0031
+Value,conditional,drawdown_change,6.5000,-0.3714,-6.8714
+Value,conditional,turnover,1.2000,1.3948,0.1948
+Value,conditional,vol_ratio,0.8300,0.8615,0.0315
+Profitability,unmanaged,sharpe,0.1900,0.2186,0.0286
+Profitability,unmanaged,max_drawdown,34.6000,31.1898,-3.4102
+Profitability,unmanaged,expected_shortfall_99,-7.2000,-6.9979,0.2021
+Profitability,conventional,sharpe_change,-0.0800,-0.0777,0.0023
+Profitability,conventional,drawdown_change,1.0000,4.9864,3.9864
+Profitability,conventional,turnover,1.6000,1.7337,0.1337
+Profitability,conventional,vol_ratio,0.9500,0.9498,-0.0002
+Profitability,conditional,sharpe_change,-0.0900,-0.0895,0.0005
+Profitability,conditional,drawdown_change,-1.5000,3.5493,5.0493
+Profitability,conditional,turnover,1.3000,1.3416,0.0416
+Profitability,conditional,vol_ratio,0.8600,0.8483,-0.0117
+Investment,unmanaged,sharpe,0.2600,0.3092,0.0492
+Investment,unmanaged,max_drawdown,48.5000,48.5522,0.0522
+Investment,unmanaged,expected_shortfall_99,-9.2000,-9.0394,0.1606
+Investment,conventional,sharpe_change,-0.2200,-0.2154,0.0046
+Investment,conventional,drawdown_change,17.5000,18.0316,0.5316
+Investment,conventional,turnover,2.0000,2.1478,0.1478
+Investment,conventional,vol_ratio,1.0000,1.0324,0.0324
+Investment,conditional,sharpe_change,-0.1800,-0.1596,0.0204
+Investment,conditional,drawdown_change,7.7000,8.0608,0.3608
+Investment,conditional,turnover,1.4000,1.4460,0.0460
+Investment,conditional,vol_ratio,0.8700,0.8807,0.0107
+Momentum,unmanaged,sharpe,0.1400,0.1797,0.0397
+Momentum,unmanaged,max_drawdown,51.3000,53.2194,1.9194
+Momentum,unmanaged,expected_shortfall_99,-18.0000,-17.6139,0.3861
+Momentum,conventional,sharpe_change,0.1600,0.1206,-0.0394
+Momentum,conventional,drawdown_change,-7.4000,-12.8963,-5.4963
+Momentum,conventional,turnover,2.0000,2.1338,0.1338
+Momentum,conventional,vol_ratio,0.9300,0.9632,0.0332
+Momentum,conditional,sharpe_change,0.1700,0.0989,-0.0711
+Momentum,conditional,drawdown_change,-6.8000,-14.9616,-8.1616
+Momentum,conditional,turnover,1.1000,1.1392,0.0392
+Momentum,conditional,vol_ratio,0.7900,0.8108,0.0208
