@@ -1,0 +1,5 @@
+base,other,sharpe_diff,ci_low,ci_high
+unmanaged,conditional (realized),0.1582,-0.0253,0.3473
+unmanaged,conditional (implied),0.0515,-0.0973,0.2071
+conditional (realized),conditional (implied),-0.1068,-0.2115,0.0005
+conventional (realized),conventional (implied),-0.0493,-0.1661,0.0779

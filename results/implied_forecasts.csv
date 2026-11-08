@@ -1,0 +1,4 @@
+signal,qlike,log_corr,return_corr
+lagged realized vol,0.5040,0.6277,-0.0046
+"VIX, unadjusted",0.2944,0.7316,0.0364
+"VIX, bias-adjusted",0.3338,0.7166,0.0555
