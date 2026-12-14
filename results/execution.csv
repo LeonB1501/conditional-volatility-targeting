@@ -1,0 +1,9 @@
+asset,case,sharpe,sharpe_change
+US market,baseline,0.6914,0.1389
+US market,one-day execution delay,0.6631,0.1106
+US market,five times trading cost,0.6579,0.1053
+US market,no leverage (L_max = 1),0.6122,0.0597
+Momentum,baseline,0.2786,0.0989
+Momentum,one-day execution delay,0.2712,0.0915
+Momentum,five times trading cost,0.1095,-0.0701
+Momentum,no leverage (L_max = 1),0.2643,0.0846
